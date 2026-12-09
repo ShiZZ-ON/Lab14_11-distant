@@ -1,4 +1,6 @@
-﻿void disper(in int[] data, out double average)
+//5 вариант средний уровень
+
+void disper(in int[] data, out double average)
 {
     double sum = 0;
     for (int i = 0; i < data.Length; i++)
